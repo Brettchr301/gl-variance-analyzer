@@ -1,0 +1,26 @@
+# Output files
+output/
+*.xlsx
+*.xls
+!src/Config.psd1
+
+# Data files - don't commit your GL exports
+data/
+*.csv
+
+# PowerShell
+*.ps1xml
+
+# Excel temp files
+~$*
+*.tmp
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
